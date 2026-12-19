@@ -1,0 +1,1 @@
+{"status": "failed", "exit": 1, "push_exit": 0, "saved": true, "engine": "opencode", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "text": "فشل الأمر — كود الخروج 1: خطأ من opencode: Provider returned error\n\n(الوكيل ماعدّلش أي ملف — مفيش حاجة تتكتب على الريبو)\n\nالتوقيت: الإعداد: تثبيت جديد (10ث) · الوكيل 141ث · الحفظ 2ث · اللفة كلها 151ث", "at": 1797699669}
