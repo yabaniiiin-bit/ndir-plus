@@ -1,1 +1,1 @@
-{"phase": "setup", "engine": "mini", "model": "", "updated": 1797702907, "events": [{"id": 1, "kind": "think", "text": "/home/runner/.local/bin/mini", "at": 1797702905}], "step": "الوكيل من الكاش — مفيش تثبيت"}
+{"phase": "starting", "engine": "mini", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "updated": 1797702908, "events": [], "step": "تهيئة البيئة"}
