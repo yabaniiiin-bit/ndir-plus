@@ -1,1 +1,1 @@
-{"phase": "setup", "engine": "opencode", "model": "", "updated": 1797700321, "events": [{"id": 1, "kind": "think", "text": "/home/runner/.nadir/npm/bin/opencode", "at": 1797700319}], "step": "الوكيل من الكاش — مفيش تثبيت"}
+{"phase": "starting", "engine": "opencode", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "updated": 1797700323, "events": [], "step": "تهيئة البيئة"}
