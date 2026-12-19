@@ -1,1 +1,1 @@
-{"phase": "running", "engine": "opencode", "model": "", "updated": 1797700748, "events": [{"id": 1, "kind": "think", "text": "/home/runner/.nadir/npm/bin/opencode", "at": 1797700748}], "step": "opencode شغّال"}
+{"phase": "setup", "engine": "opencode", "model": "", "updated": 1797700750, "events": [{"id": 1, "kind": "think", "text": "/home/runner/.nadir/npm/bin/opencode", "at": 1797700748}], "step": "الوكيل من الكاش — مفيش تثبيت"}
