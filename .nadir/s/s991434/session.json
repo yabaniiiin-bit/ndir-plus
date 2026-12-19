@@ -1,1 +1,1 @@
-{"phase": "setup", "engine": "mini", "model": "", "updated": 1797701900, "events": [], "step": "تثبيت mini"}
+{"phase": "running", "engine": "mini", "model": "", "updated": 1797701940, "events": [{"id": 1, "kind": "think", "text": "/home/runner/.local/bin/mini", "at": 1797701940}], "step": "mini شغّال"}
