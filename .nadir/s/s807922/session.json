@@ -1,1 +1,1 @@
-{"phase": "running", "engine": "mini", "model": "", "updated": 1797702905, "events": [{"id": 1, "kind": "think", "text": "/home/runner/.local/bin/mini", "at": 1797702905}], "step": "mini شغّال"}
+{"phase": "setup", "engine": "mini", "model": "", "updated": 1797702907, "events": [{"id": 1, "kind": "think", "text": "/home/runner/.local/bin/mini", "at": 1797702905}], "step": "الوكيل من الكاش — مفيش تثبيت"}
