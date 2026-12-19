@@ -1,1 +1,1 @@
-{"phase": "starting", "engine": "opencode", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "updated": 1797699518, "events": [], "step": "تهيئة البيئة"}
+{"phase": "running", "engine": "opencode", "model": "nvidia/nemotron-3-ultra-550b-a55b:free", "updated": 1797699520, "events": [{"id": 1, "kind": "think", "text": "المشغّل بدأ — تهيئة البيئة", "at": 1797699520}], "step": "بدء"}
